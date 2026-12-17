@@ -13,7 +13,6 @@ lazy val it = project
   .settings(libraryDependencies ++= AppDependencies.itDependencies)
   excludeDependencies ++= Seq(
     ExclusionRule("com.rabbitmq", "amqp-client"),
-    ExclusionRule("io.jsonwebtoken", "jjwt-impl"),
     ExclusionRule("io.netty", "netty-codec-base"),
     ExclusionRule("io.netty", "netty-handler")
  )
